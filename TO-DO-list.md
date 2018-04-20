@@ -4,3 +4,4 @@ TO-DO
 3.Messenger
 4.Notifications
 5.Posts ordering
+6. Fix bug when you don't add fields to post activity
