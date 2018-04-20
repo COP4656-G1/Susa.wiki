@@ -14,3 +14,4 @@ Fixed the floating button to change visibility when bottom sheet state changes
 Added a custom Toolbar
 Added the map icon to the right corner of the toolbar
 Added a map activity (map icon opens up the map view)
+Added favorites icon to the toolbar on both feed activity and favorites activity
