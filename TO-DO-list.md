@@ -5,6 +5,10 @@ TO-DO
 4.Notifications
 5.Posts ordering
 6. Fix bug when you don't add fields to post activity[completed- Ajayi April 20]
+7. add back button to the favorites page, and prevent layers of activity
+8 add back button to post page
+9. sign out button crashes 
+10. add google map search address to post page
 
 Completed[Oluwatobi Ajayi]
 1Added ability to upload 3 photos for each post
