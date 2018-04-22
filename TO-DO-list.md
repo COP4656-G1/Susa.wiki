@@ -7,7 +7,6 @@ TO-DO
 6. Fix bug when you don't add fields to post activity[completed- Ajayi April 20]
 7. add back button to the favorites page, and prevent layers of activity
 8 add back button to post page
-9. sign out button crashes 
 10. add google map search address to post page
 11. Fix bugs that crashes app whenever the app opens for the first time without a user already signed in. [completed Ajayi April 22]
 
