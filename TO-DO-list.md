@@ -9,6 +9,7 @@ TO-DO
 8 add back button to post page
 9. sign out button crashes 
 10. add google map search address to post page
+11. Fix bugs that crashes app whenever the app opens for the first time without a user already signed in. [completed Ajayi April 22]
 
 Completed[Oluwatobi Ajayi]
 1Added ability to upload 3 photos for each post
@@ -21,3 +22,4 @@ Completed[Oluwatobi Ajayi]
 8Added favorites icon to the toolbar on both feed activity and favorites activity
 9Fix bug when user doesn't upload picture in post 
 10 Added default image
+11 Added splash Screen
