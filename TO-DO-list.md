@@ -30,4 +30,8 @@ Completed[William Lambert]
 4 Added User information page, where Users can view/edit information
 5 Added a User posts page, users can see all they posted
 6 Added ability for users to delete posts and change the option from vacant to occupied.
- 
+Completed[Christopher Holder]
+1. Added Message activity which displays messages.
+2. Alter feed so that it is displayed in order by its timestamp.
+3. Added contact activity.
+4. Fix issue related with showing the last post on the feed.
