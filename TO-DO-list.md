@@ -22,3 +22,12 @@ Completed[Oluwatobi Ajayi]
 9Fix bug when user doesn't upload picture in post 
 10 Added default image
 11 Added splash Screen
+
+Completed[William Lambert]
+1 Added ability to search posts
+2 Switched the database from Firebase to Fire Store
+3 Added ability to track how many likes a post has.
+4 Added User information page, where Users can view/edit information
+5 Added a User posts page, users can see all they posted
+6 Added ability for users to delete posts and change the option from vacant to occupied.
+ 
