@@ -1,9 +1,8 @@
 TO-DO
 1. add bottom sheet list to favorites page
 2.Google maps[in progress April 20]
-3.Messenger
-4.Notifications
-5.Posts ordering
+3.Messenger[Christopher Holder]
+5.Posts Likes[William Lambert]
 6. Fix bug when you don't add fields to post activity[completed- Ajayi April 20]
 7. add back button to the favorites page, and prevent layers of activity
 8 add back button to post page
